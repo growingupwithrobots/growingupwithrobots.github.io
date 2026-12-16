@@ -1,0 +1,62 @@
+:root {
+  --ink: #102a2e;
+  --body: #2f4548;
+  --muted: #5a7174;
+  --mist: #f2f8f7;
+  --surface: #ffffff;
+  --accent: #7ddecf;
+  --accent-strong: #5fd0be;
+  --accent-ink: #0d6b62;
+  --max: 980px;
+
+  --display: 'Manrope', 'Avenir Next', sans-serif;
+  --sans: 'Source Sans 3', 'Avenir Next', sans-serif;
+  --talk: #c9852a;
+  --talk-soft: #f6e6c8;
+  --talk-ink: #7a4e12;
+
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--body);
+  background: var(--mist);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  font-weight: 700;
+}
